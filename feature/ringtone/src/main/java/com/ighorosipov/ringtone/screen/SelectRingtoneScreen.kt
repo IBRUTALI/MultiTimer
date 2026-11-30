@@ -39,7 +39,7 @@ import com.ighorosipov.core_presentation.components.MainAppState
 import com.ighorosipov.core_presentation.components.ToolbarIcon
 import com.ighorosipov.core_presentation.components.handleGlobalIntent
 import com.ighorosipov.ringtone.viewmodel.SelectRingtoneViewModel
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

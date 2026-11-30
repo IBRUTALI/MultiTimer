@@ -1,14 +1,13 @@
-package com.ighorosipov.multitimer.di
+package com.ighorosipov.multitimer.navigation
 
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import androidx.core.net.toUri
-import com.ighorosipov.domain.timer.notification.ActivityIntentProvider
+import com.ighorosipov.core_android_service.notification.ActivityIntentProvider
 import com.ighorosipov.domain.timer.notification.NotificationTarget
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
-
 
 class ActivityIntentProviderImpl @Inject constructor(
     @ApplicationContext private val context: Context

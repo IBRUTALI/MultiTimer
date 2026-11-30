@@ -2,7 +2,7 @@ package com.ighorosipov.core_presentation.navigation
 
 import android.os.Bundle
 import androidx.annotation.DrawableRes
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 import kotlinx.serialization.Serializable
 
 sealed class BottomNavItems(

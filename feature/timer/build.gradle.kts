@@ -51,6 +51,7 @@ dependencies {
     implementation(project(":domain"))
     implementation(project(":utils"))
     implementation(project(":core-presentation"))
+    testImplementation(project(":core-testing"))
 
     implementation(libs.androidx.material.icons.core)
     implementation(libs.androidx.core.ktx)

@@ -20,7 +20,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.ighorosipov.core_presentation.theme.LocalCustomColorsPalette
 import com.ighorosipov.core_presentation.theme.MultiTimerTheme
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @Composable
 fun RingtoneButton(

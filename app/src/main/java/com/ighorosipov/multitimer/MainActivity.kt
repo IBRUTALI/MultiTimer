@@ -33,7 +33,7 @@ import com.ighorosipov.core_presentation.theme.LocalCustomColorsPalette
 import com.ighorosipov.core_presentation.theme.MultiTimerTheme
 import com.ighorosipov.multitimer.navigation.NavigationGraph
 import com.ighorosipov.multitimer.ui.MainActivityIntent
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

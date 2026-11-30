@@ -13,14 +13,14 @@ import android.widget.RemoteViews
 import androidx.core.app.NotificationCompat
 import androidx.core.content.getSystemService
 import androidx.core.graphics.toColorInt
-import com.ighorosipov.core_android_service.NotificationChannelHelper
+import com.ighorosipov.core_android_service.notification.ActivityIntentProvider
+import com.ighorosipov.core_android_service.notification.NotificationChannelHelper
 import com.ighorosipov.domain.timer.TimerServiceActions
 import com.ighorosipov.domain.timer.model.TimerRuntimeState
 import com.ighorosipov.domain.timer.model.TimerStatus
 import com.ighorosipov.domain.timer.model.isRunning
-import com.ighorosipov.domain.timer.notification.ActivityIntentProvider
 import com.ighorosipov.domain.timer.notification.NotificationTarget
-import com.ighorosipov.utils.R
+import com.ighorosipov.data.R
 import com.ighorosipov.utils.TimeFormat
 import com.ighorosipov.utils.formatTime
 import dagger.hilt.android.qualifiers.ApplicationContext

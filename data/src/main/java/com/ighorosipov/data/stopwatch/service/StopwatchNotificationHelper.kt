@@ -7,11 +7,11 @@ import android.content.Intent
 import android.os.SystemClock
 import android.widget.RemoteViews
 import androidx.core.app.NotificationCompat
+import com.ighorosipov.core_android_service.notification.ActivityIntentProvider
 import com.ighorosipov.domain.stopwatch.StopwatchServiceActions
 import com.ighorosipov.domain.stopwatch.model.Stopwatch
-import com.ighorosipov.domain.timer.notification.ActivityIntentProvider
 import com.ighorosipov.domain.timer.notification.NotificationTarget
-import com.ighorosipov.utils.R
+import com.ighorosipov.data.R
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 

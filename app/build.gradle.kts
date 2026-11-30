@@ -74,6 +74,7 @@ dependencies {
     implementation(project(":domain"))
     implementation(project(":utils"))
     implementation(project(":core-presentation"))
+    implementation(project(":core-android-service"))
     implementation(project(":feature:timer"))
     implementation(project(":feature:alarm"))
     implementation(project(":feature:player"))

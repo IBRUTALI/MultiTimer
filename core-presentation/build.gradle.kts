@@ -50,6 +50,7 @@ dependencies {
 
     // Module
     implementation(project(":utils"))
+    implementation(project(":domain"))
 
     implementation(kotlin("reflect"))
 

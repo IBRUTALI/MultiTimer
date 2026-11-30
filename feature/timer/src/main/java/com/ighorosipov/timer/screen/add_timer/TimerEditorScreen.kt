@@ -45,7 +45,7 @@ import com.ighorosipov.core_presentation.components.handleGlobalIntent
 import com.ighorosipov.timer.components.ItemColor
 import com.ighorosipov.timer.components.TimerWidget
 import com.ighorosipov.timer.viewmodel.TimerEditorViewModel
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 import com.ighorosipov.utils.TimerEditorScreenType
 
 @OptIn(ExperimentalMaterial3Api::class)
