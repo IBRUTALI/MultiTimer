@@ -32,7 +32,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.ighorosipov.core_presentation.theme.MultiTimerTheme
 import com.ighorosipov.stopwatch.screen.LapUiModel
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 import com.ighorosipov.utils.TimeFormat
 import com.ighorosipov.utils.formatTime
 import java.util.Locale

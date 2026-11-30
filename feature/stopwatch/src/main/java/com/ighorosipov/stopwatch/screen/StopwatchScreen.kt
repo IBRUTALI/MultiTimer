@@ -32,7 +32,7 @@ import com.ighorosipov.stopwatch.components.LeftControlButton
 import com.ighorosipov.stopwatch.components.RightControlButton
 import com.ighorosipov.stopwatch.components.StopwatchDial
 import com.ighorosipov.stopwatch.viewmodel.StopwatchViewModel
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @Composable
 fun StopwatchScreen(

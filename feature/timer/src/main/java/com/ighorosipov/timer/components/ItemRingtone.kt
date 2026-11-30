@@ -26,7 +26,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.ighorosipov.core_presentation.components.BaseCheckBox
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable

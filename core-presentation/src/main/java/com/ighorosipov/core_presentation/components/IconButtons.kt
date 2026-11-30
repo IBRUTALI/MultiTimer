@@ -12,7 +12,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.ighorosipov.core_presentation.theme.LocalCustomColorsPalette
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @Composable
 fun AddIconButton(

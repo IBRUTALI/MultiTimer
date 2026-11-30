@@ -27,7 +27,11 @@ android {
 }
 
 dependencies {
+    
+    //Module
     implementation(project(":utils"))
+    implementation(project(":domain"))
+
     implementation(kotlin("reflect"))
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.core.ktx)

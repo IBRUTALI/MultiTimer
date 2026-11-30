@@ -45,7 +45,7 @@ import com.ighorosipov.domain.timer.model.TimerStatus
 import com.ighorosipov.domain.timer.model.isIdle
 import com.ighorosipov.timer.components.TimerCard
 import com.ighorosipov.timer.viewmodel.TimerViewModel
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 import kotlinx.coroutines.delay
 import kotlin.time.Duration.Companion.milliseconds
 

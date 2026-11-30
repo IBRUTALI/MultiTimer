@@ -1,6 +1,7 @@
 package com.ighorosipov.multitimer.di
 
-import com.ighorosipov.domain.timer.notification.ActivityIntentProvider
+import com.ighorosipov.core_android_service.notification.ActivityIntentProvider
+import com.ighorosipov.multitimer.navigation.ActivityIntentProviderImpl
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn

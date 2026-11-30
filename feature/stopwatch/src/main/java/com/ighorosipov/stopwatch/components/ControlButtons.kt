@@ -7,7 +7,7 @@ import com.ighorosipov.core_presentation.theme.LocalCustomColorsPalette
 import com.ighorosipov.core_presentation.theme.MultiTimerTheme
 import com.ighorosipov.domain.stopwatch.model.StopwatchStatus
 import com.ighorosipov.stopwatch.screen.StopwatchState
-import com.ighorosipov.utils.R
+import com.ighorosipov.core_presentation.R
 
 @Composable
 fun LeftControlButton(

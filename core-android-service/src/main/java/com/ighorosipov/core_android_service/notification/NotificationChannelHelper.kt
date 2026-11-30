@@ -1,4 +1,4 @@
-package com.ighorosipov.core_android_service
+package com.ighorosipov.core_android_service.notification
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
