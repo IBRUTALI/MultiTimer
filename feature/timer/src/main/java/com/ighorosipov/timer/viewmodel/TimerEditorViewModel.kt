@@ -8,8 +8,8 @@ import com.ighorosipov.core_presentation.misc.RingtoneResultBus
 import com.ighorosipov.core_presentation.navigation.Routes
 import com.ighorosipov.core_presentation.viewmodel.BaseViewModel
 import com.ighorosipov.domain.ringtone.model.Ringtone
-import com.ighorosipov.domain.timer.model.Timer
 import com.ighorosipov.domain.ringtone.repository.RingtoneRepository
+import com.ighorosipov.domain.timer.model.Timer
 import com.ighorosipov.domain.timer.repository.TimerRepository
 import com.ighorosipov.timer.screen.add_timer.TimerEditorScreenIntent
 import com.ighorosipov.timer.screen.add_timer.TimerEditorState
@@ -68,7 +68,9 @@ class TimerEditorViewModel @AssistedInject constructor(
     }
 
     fun onBackClick() {
-        sendIntent(BaseUIIntent.NavigateBack)
+        viewModelScope.launch {
+            sendIntent(BaseUIIntent.NavigateBack)
+        }
     }
 
     fun onTimerNameChange(value: String) {
@@ -184,7 +186,9 @@ class TimerEditorViewModel @AssistedInject constructor(
     }
 
     fun onSelectRingtoneClick() {
-        sendIntent(BaseUIIntent.Navigate(Routes.SelectRingtoneScreen))
+        viewModelScope.launch {
+            sendIntent(BaseUIIntent.Navigate(Routes.SelectRingtoneScreen))
+        }
     }
 
 }

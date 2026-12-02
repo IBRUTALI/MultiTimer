@@ -1,4 +1,4 @@
-package com.ighorosipov.core_testing.fake
+package com.ighorosipov.core_testing.fake.timer
 
 import com.ighorosipov.domain.timer.TimerController
 import com.ighorosipov.domain.timer.use_case.PauseTimerUseCase

@@ -51,6 +51,7 @@ dependencies {
     implementation(project(":domain"))
     implementation(project(":utils"))
     implementation(project(":core-presentation"))
+    implementation(project(":core-testing"))
 
     implementation(libs.androidx.material.icons.core)
     implementation(libs.androidx.core.ktx)
@@ -61,13 +62,19 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+    //Test
+    testImplementation(libs.junit)
+    testImplementation(libs.androidx.junit)
+    testImplementation(libs.androidx.espresso.core)
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation(libs.androidx.ui.test.junit4)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.turbine)
+    androidTestImplementation(libs.turbine)
+    testImplementation(libs.kotlinx.coroutines.test)
 
     // Navigation
     implementation(libs.androidx.navigation.compose)
