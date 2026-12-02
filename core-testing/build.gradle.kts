@@ -27,6 +27,8 @@ dependencies {
     implementation(project(":utils"))
     implementation(project(":core-android-service"))
 
+    implementation(libs.kotlinx.coroutines.core)
+
     // TEST
     testImplementation(libs.junit)
     testImplementation(libs.androidx.junit)

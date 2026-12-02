@@ -59,14 +59,16 @@ class StopwatchViewModel @Inject constructor(
     }
 
     fun onStart() {
-        if (permissionGateway.hasNotificationPermission()) {
-            startStopwatchUseCase(
-                id = SINGLE_STOPWATCH_ID,
-                name = "Stopwatch",
-                colorHex = "#6750A4"
-            )
-        } else {
-            sendIntent(StopwatchScreenIntent.RequestNotificationPermission)
+        viewModelScope.launch {
+            if (permissionGateway.hasNotificationPermission()) {
+                startStopwatchUseCase(
+                    id = SINGLE_STOPWATCH_ID,
+                    name = "Stopwatch",
+                    colorHex = "#6750A4"
+                )
+            } else {
+                sendIntent(StopwatchScreenIntent.RequestNotificationPermission)
+            }
         }
     }
 

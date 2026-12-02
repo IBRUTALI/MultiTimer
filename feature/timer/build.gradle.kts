@@ -52,6 +52,7 @@ dependencies {
     implementation(project(":utils"))
     implementation(project(":core-presentation"))
     testImplementation(project(":core-testing"))
+    androidTestImplementation(project(":core-testing"))
 
     implementation(libs.androidx.material.icons.core)
     implementation(libs.androidx.core.ktx)
@@ -72,6 +73,7 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     testImplementation(libs.robolectric)
     testImplementation(libs.turbine)
+    androidTestImplementation(libs.turbine)
     testImplementation(libs.kotlinx.coroutines.test)
 
     // Navigation

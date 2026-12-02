@@ -51,23 +51,27 @@ class TimerViewModel @Inject constructor(
     }
 
     fun onAddTimerClick() {
-        sendIntent(
-            intent = BaseUIIntent.Navigate(
-                Routes.TimerEditorScreen.Add
+        viewModelScope.launch {
+            sendIntent(
+                intent = BaseUIIntent.Navigate(
+                    Routes.TimerEditorScreen.Add
+                )
             )
-        )
+        }
     }
 
     fun onEditTimerClick(
         timerId: String
     ) {
-        sendIntent(
-            intent = BaseUIIntent.Navigate(
-                Routes.TimerEditorScreen.Edit(
-                    timerId = timerId
+        viewModelScope.launch {
+            sendIntent(
+                intent = BaseUIIntent.Navigate(
+                    Routes.TimerEditorScreen.Edit(
+                        timerId = timerId
+                    )
                 )
             )
-        )
+        }
     }
 
     fun onDeleteTimer(
@@ -93,10 +97,12 @@ class TimerViewModel @Inject constructor(
     }
 
     fun onPlayPauseClick(timerId: String) {
-        if (permissionGateway.hasNotificationPermission()) {
-            playPause(timerId = timerId)
-        } else {
-            sendIntent(TimerScreenIntent.RequestNotificationPermission(timerId = timerId))
+        viewModelScope.launch {
+            if (permissionGateway.hasNotificationPermission()) {
+                playPause(timerId = timerId)
+            } else {
+                sendIntent(TimerScreenIntent.RequestNotificationPermission(timerId = timerId))
+            }
         }
     }
 

@@ -30,20 +30,16 @@ abstract class BaseViewModel<State, Intent>(
         _state.update(reducer)
     }
 
-    protected fun sendIntent(
+    protected suspend fun sendIntent(
         intent: BaseUIIntent
     ) {
-        viewModelScope.launch {
-            _globalIntents.emit(intent)
-        }
+        _globalIntents.emit(intent)
     }
 
-    protected fun sendIntent(
+    protected suspend fun sendIntent(
         intent: Intent
     ) {
-        viewModelScope.launch {
-            _intents.emit(intent)
-        }
+        _intents.emit(intent)
     }
 
     fun showSnackbar(text: String) {

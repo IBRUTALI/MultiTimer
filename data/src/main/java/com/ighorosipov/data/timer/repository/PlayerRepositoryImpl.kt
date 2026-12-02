@@ -31,5 +31,4 @@ class PlayerRepositoryImpl @Inject constructor(
         return mediaPlayer.isPlaying
     }
 
-
 }

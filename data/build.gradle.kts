@@ -75,6 +75,7 @@ dependencies {
     testImplementation(libs.androidx.room.testing)
     testImplementation(libs.turbine)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.mockk)
 
     //Hilt
     implementation(libs.hilt.android)
